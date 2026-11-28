@@ -1,0 +1,192 @@
+{
+  "overall_cpl": {
+    "n_plies": 236,
+    "mean_cpl": 2.94,
+    "mean_cpl_ci95_low": 2.04,
+    "mean_cpl_ci95_high": 3.9,
+    "std_cpl": 7.26,
+    "median_cpl": 0.0,
+    "iqr_cpl": 2.0,
+    "p90_cpl": 11.0,
+    "p95_cpl": 16.5,
+    "max_cpl": 55,
+    "zero_cpl_rate_pct": 71.6,
+    "engine_best_agreement_pct": 63.6,
+    "accuracy_from_mean_cpl": 87.6
+  },
+  "player_comparison": {
+    "players": {
+      "Gukesh": {
+        "moves": 118,
+        "as_white": 20,
+        "as_black": 98,
+        "mean_cpl": 2.88,
+        "mean_cpl_ci95": [
+          1.82,
+          4.19
+        ],
+        "median_cpl": 0.0,
+        "iqr_cpl": 2.0,
+        "std_cpl": 6.45,
+        "max_cpl": 38,
+        "engine_best_rate_pct": 61.0,
+        "accuracy_from_mean_cpl": 87.84,
+        "mean_move_accuracy": 90.65,
+        "inaccuracies": 0,
+        "mistakes": 0,
+        "blunders": 0
+      },
+      "Sindarov": {
+        "moves": 118,
+        "as_white": 98,
+        "as_black": 20,
+        "mean_cpl": 3.0,
+        "mean_cpl_ci95": [
+          1.71,
+          4.47
+        ],
+        "median_cpl": 0.0,
+        "iqr_cpl": 1.75,
+        "std_cpl": 8.02,
+        "max_cpl": 55,
+        "engine_best_rate_pct": 66.1,
+        "accuracy_from_mean_cpl": 87.37,
+        "mean_move_accuracy": 91.12,
+        "inaccuracies": 1,
+        "mistakes": 0,
+        "blunders": 0
+      }
+    },
+    "comparison_test": {
+      "test": "Mann-Whitney U (two-sided)",
+      "u_statistic": 7219.5,
+      "p_value": 0.5378,
+      "statistically_significant_0_05": false,
+      "note": "Sample covers 3 drawn games (118 plies per player). Moves within the same game are not strictly independent."
+    }
+  },
+  "correlations": [
+    {
+      "pair": "Move number vs Centipawn loss",
+      "x": "move_number",
+      "y": "centipawn_loss",
+      "n": 236,
+      "spearman_rho": -0.1529,
+      "p_value": 0.0187,
+      "significant_0_05": true
+    },
+    {
+      "pair": "Remaining clock (s) vs Centipawn loss",
+      "x": "clock_seconds",
+      "y": "centipawn_loss",
+      "n": 236,
+      "spearman_rho": 0.1343,
+      "p_value": 0.0392,
+      "significant_0_05": true
+    },
+    {
+      "pair": "Legal moves available vs Centipawn loss",
+      "x": "legal_moves",
+      "y": "centipawn_loss",
+      "n": 236,
+      "spearman_rho": 0.1712,
+      "p_value": 0.0084,
+      "significant_0_05": true
+    },
+    {
+      "pair": "Absolute evaluation vs Centipawn loss",
+      "x": "abs_eval",
+      "y": "centipawn_loss",
+      "n": 236,
+      "spearman_rho": 0.1444,
+      "p_value": 0.0265,
+      "significant_0_05": true
+    },
+    {
+      "pair": "Move number vs Stockfish draw WDL (permille)",
+      "x": "move_number",
+      "y": "wdl_white_draw",
+      "n": 236,
+      "spearman_rho": 0.9079,
+      "p_value": 0.0,
+      "significant_0_05": true
+    }
+  ],
+  "phase_breakdown": [
+    {
+      "phase": "opening",
+      "plies": 63,
+      "mean_cpl": 3.71,
+      "ci95_low": 1.92,
+      "ci95_high": 5.86,
+      "median_cpl": 0.0,
+      "engine_best_pct": 65.1,
+      "mean_eval_swing_cp": 6.17,
+      "captures": 13,
+      "checks": 1
+    },
+    {
+      "phase": "middlegame",
+      "plies": 24,
+      "mean_cpl": 5.62,
+      "ci95_low": 1.92,
+      "ci95_high": 11.0,
+      "median_cpl": 0.0,
+      "engine_best_pct": 54.2,
+      "mean_eval_swing_cp": 7.83,
+      "captures": 1,
+      "checks": 0
+    },
+    {
+      "phase": "endgame",
+      "plies": 149,
+      "mean_cpl": 2.18,
+      "ci95_low": 1.31,
+      "ci95_high": 3.14,
+      "median_cpl": 0.0,
+      "engine_best_pct": 64.4,
+      "mean_eval_swing_cp": 3.89,
+      "captures": 25,
+      "checks": 14
+    }
+  ],
+  "game_tactical_counts": [
+    {
+      "game_number": 1,
+      "plies": 76,
+      "captures": 14,
+      "checks": 8,
+      "only_legal_moves": 1,
+      "engine_best_moves": 53,
+      "engine_best_pct": 69.7,
+      "mean_cpl": 3.05,
+      "accuracy_score": 87.16,
+      "min_clock_s": 280
+    },
+    {
+      "game_number": 2,
+      "plies": 40,
+      "captures": 2,
+      "checks": 0,
+      "only_legal_moves": 0,
+      "engine_best_moves": 18,
+      "engine_best_pct": 45.0,
+      "mean_cpl": 4.3,
+      "accuracy_score": 82.39,
+      "min_clock_s": 2533
+    },
+    {
+      "game_number": 3,
+      "plies": 120,
+      "captures": 23,
+      "checks": 7,
+      "only_legal_moves": 1,
+      "engine_best_moves": 79,
+      "engine_best_pct": 65.8,
+      "mean_cpl": 2.42,
+      "accuracy_score": 89.7,
+      "min_clock_s": 8
+    }
+  ],
+  "n_cpl_outliers": 10
+}

@@ -1,0 +1,10 @@
+{
+  "version": "Stockfish 19",
+  "depth": 16,
+  "threads": 1,
+  "hash_mb": 128,
+  "perspective": "white",
+  "executable": "C:\\Users\\HP\\OneDrive\\Documents\\Desktop\\world-championship-match-lab\\engine\\stockfish.exe",
+  "wdl_supported": true,
+  "positions_cached": 228
+}

@@ -1,0 +1,3 @@
+player,moves,as_white,as_black,mean_cpl,median_cpl,inaccuracies,mistakes,blunders,major_errors
+Gukesh,118,20,98,2.88,0.0,0,0,0,0
+Sindarov,118,98,20,3.0,0.0,1,0,0,0

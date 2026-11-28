@@ -1,0 +1,4 @@
+game_number,plies,captures,checks,only_legal_moves,engine_best_moves,engine_best_pct,mean_cpl,accuracy_score,min_clock_s
+1,76,14,8,1,53,69.7,3.05,87.16,280
+2,40,2,0,0,18,45.0,4.3,82.39,2533
+3,120,23,7,1,79,65.8,2.42,89.7,8

@@ -1,0 +1,4 @@
+phase,plies,mean_cpl,ci95_low,ci95_high,median_cpl,engine_best_pct,mean_eval_swing_cp,captures,checks
+opening,63,3.71,1.92,5.86,0.0,65.1,6.17,13,1
+middlegame,24,5.62,1.92,11.0,0.0,54.2,7.83,1,0
+endgame,149,2.18,1.31,3.14,0.0,64.4,3.89,25,14

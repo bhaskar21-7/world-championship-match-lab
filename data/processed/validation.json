@@ -1,0 +1,306 @@
+[
+  {
+    "game_number": 1,
+    "event": "WCh 2026",
+    "site": "Geneva SUI",
+    "date": "2026.11.24",
+    "round": "1.1",
+    "white": "Sindarov, Javokhir",
+    "black": "Gukesh, D",
+    "white_short": "Sindarov",
+    "black_short": "Gukesh",
+    "result": "1/2-1/2",
+    "eco": "C67",
+    "opening": "Ruy Lopez",
+    "variation": "Berlin defence, open variation",
+    "time_control": "120'/40m + 30'/end, 30\\\"/move from move 41",
+    "plies": 76,
+    "moves": 38,
+    "illegal_moves": [],
+    "checks": {
+      "date": true,
+      "white": true,
+      "black": true,
+      "result": true,
+      "plies": true,
+      "eco": true,
+      "opening_moves": true,
+      "legal": true,
+      "result_header_matches_tag": true
+    },
+    "verified": true,
+    "termination": "threefold repetition",
+    "termination_detail": {
+      "mechanism": "threefold repetition",
+      "result": "1/2-1/2",
+      "final_fen": "r2r2k1/1pp2p2/2n4B/2p4R/2P3P1/1PbN3P/8/3R2K1 w - - 13 39",
+      "threefold_on_board": true,
+      "fifty_move_available": false,
+      "stalemate": false,
+      "insufficient_material": false,
+      "checkmate": false,
+      "in_check": false,
+      "halfmove_clock": 13,
+      "checks_only_note": false
+    },
+    "final_material": "White has 1 king, 2 rooks, 1 bishop, 1 knight, 4 pawns. Black has 1 king, 2 rooks, 1 bishop, 1 knight, 4 pawns.",
+    "opposite_colored_bishops": false,
+    "repetitions": [
+      {
+        "position_key": "r2r2k1/1pp2p2/2n4B/2p4R/2P3P1/1PbN3P/8/3R2K1 w - -",
+        "occurrences": 4,
+        "plies": [
+          64,
+          68,
+          72,
+          76
+        ],
+        "moves": [
+          "Kg8",
+          "Kg8",
+          "Kg8",
+          "Kg8"
+        ],
+        "all_visits_were_checks": false,
+        "fen": "r2r2k1/1pp2p2/2n4B/2p4R/2P3P1/1PbN3P/8/3R2K1 w - - 13 39"
+      },
+      {
+        "position_key": "r2r2k1/1pp2p2/2n4B/2p3R1/2P3P1/1PbN3P/8/3R2K1 b - -",
+        "occurrences": 3,
+        "plies": [
+          65,
+          69,
+          73
+        ],
+        "moves": [
+          "Rg5+",
+          "Rg5+",
+          "Rg5+"
+        ],
+        "all_visits_were_checks": true,
+        "fen": "r2r2k1/1pp2p2/2n4B/2p3R1/2P3P1/1PbN3P/8/3R2K1 b - - 10 37"
+      },
+      {
+        "position_key": "r2r4/1pp2p1k/2n4B/2p3R1/2P3P1/1PbN3P/8/3R2K1 w - -",
+        "occurrences": 3,
+        "plies": [
+          66,
+          70,
+          74
+        ],
+        "moves": [
+          "Kh7",
+          "Kh7",
+          "Kh7"
+        ],
+        "all_visits_were_checks": false,
+        "fen": "r2r4/1pp2p1k/2n4B/2p3R1/2P3P1/1PbN3P/8/3R2K1 w - - 11 38"
+      },
+      {
+        "position_key": "r2r4/1pp2p1k/2n4B/2p4R/2P3P1/1PbN3P/8/3R2K1 b - -",
+        "occurrences": 3,
+        "plies": [
+          67,
+          71,
+          75
+        ],
+        "moves": [
+          "Rh5",
+          "Rh5",
+          "Rh5"
+        ],
+        "all_visits_were_checks": false,
+        "fen": "r2r4/1pp2p1k/2n4B/2p4R/2P3P1/1PbN3P/8/3R2K1 b - - 12 38"
+      }
+    ],
+    "perpetual_check_repetition": true
+  },
+  {
+    "game_number": 2,
+    "event": "WCh 2026",
+    "site": "Geneva SUI",
+    "date": "2026.11.25",
+    "round": "2.1",
+    "white": "Gukesh, D",
+    "black": "Sindarov, Javokhir",
+    "white_short": "Gukesh",
+    "black_short": "Sindarov",
+    "result": "1/2-1/2",
+    "eco": "D02",
+    "opening": "Queen's bishop game",
+    "variation": "",
+    "time_control": "120'/40m + 30'/end, 30\\\"/move from move 41",
+    "plies": 40,
+    "moves": 20,
+    "illegal_moves": [],
+    "checks": {
+      "date": true,
+      "white": true,
+      "black": true,
+      "result": true,
+      "plies": true,
+      "eco": true,
+      "opening_moves": true,
+      "legal": true,
+      "result_header_matches_tag": true
+    },
+    "verified": true,
+    "termination": "threefold repetition",
+    "termination_detail": {
+      "mechanism": "threefold repetition",
+      "result": "1/2-1/2",
+      "final_fen": "2rqbrk1/pp2b1pp/4pn2/2pp1p2/P2P4/2PBPPB1/1P1NQ1PP/R4RK1 w - - 9 21",
+      "threefold_on_board": true,
+      "fifty_move_available": false,
+      "stalemate": false,
+      "insufficient_material": false,
+      "checkmate": false,
+      "in_check": false,
+      "halfmove_clock": 9,
+      "checks_only_note": false
+    },
+    "final_material": "White has 1 king, 1 queen, 2 rooks, 2 bishops, 1 knight, 8 pawns. Black has 1 king, 1 queen, 2 rooks, 2 bishops, 1 knight, 8 pawns.",
+    "opposite_colored_bishops": false,
+    "repetitions": [
+      {
+        "position_key": "2rqbrk1/pp1nb1pp/4p3/2pp1p2/P2P4/2PBPPB1/1P1NQ1PP/R4RK1 b - -",
+        "occurrences": 3,
+        "plies": [
+          31,
+          35,
+          39
+        ],
+        "moves": [
+          "f3",
+          "Bg3",
+          "Bg3"
+        ],
+        "all_visits_were_checks": false,
+        "fen": "2rqbrk1/pp1nb1pp/4p3/2pp1p2/P2P4/2PBPPB1/1P1NQ1PP/R4RK1 b - - 8 20"
+      },
+      {
+        "position_key": "2rqbrk1/pp2b1pp/4pn2/2pp1p2/P2P4/2PBPPB1/1P1NQ1PP/R4RK1 w - -",
+        "occurrences": 3,
+        "plies": [
+          32,
+          36,
+          40
+        ],
+        "moves": [
+          "Nf6",
+          "Nf6",
+          "Nf6"
+        ],
+        "all_visits_were_checks": false,
+        "fen": "2rqbrk1/pp2b1pp/4pn2/2pp1p2/P2P4/2PBPPB1/1P1NQ1PP/R4RK1 w - - 9 21"
+      },
+      {
+        "position_key": "2rqbrk1/pp2b1pp/4pn2/2ppBp2/P2P4/2PBPP2/1P1NQ1PP/R4RK1 b - -",
+        "occurrences": 2,
+        "plies": [
+          33,
+          37
+        ],
+        "moves": [
+          "Be5",
+          "Be5"
+        ],
+        "all_visits_were_checks": false,
+        "fen": "2rqbrk1/pp2b1pp/4pn2/2ppBp2/P2P4/2PBPP2/1P1NQ1PP/R4RK1 b - - 6 19"
+      },
+      {
+        "position_key": "2rqbrk1/pp1nb1pp/4p3/2ppBp2/P2P4/2PBPP2/1P1NQ1PP/R4RK1 w - -",
+        "occurrences": 2,
+        "plies": [
+          34,
+          38
+        ],
+        "moves": [
+          "Nd7",
+          "Nd7"
+        ],
+        "all_visits_were_checks": false,
+        "fen": "2rqbrk1/pp1nb1pp/4p3/2ppBp2/P2P4/2PBPP2/1P1NQ1PP/R4RK1 w - - 7 20"
+      }
+    ],
+    "perpetual_check_repetition": false
+  },
+  {
+    "game_number": 3,
+    "event": "WCh 2026",
+    "site": "Geneva SUI",
+    "date": "2026.11.26",
+    "round": "3.1",
+    "white": "Sindarov, Javokhir",
+    "black": "Gukesh, D",
+    "white_short": "Sindarov",
+    "black_short": "Gukesh",
+    "result": "1/2-1/2",
+    "eco": "C67",
+    "opening": "Ruy Lopez",
+    "variation": "Berlin defence, Cordel variation",
+    "time_control": "120'/40m + 30'/end, 30\\\"/move from move 41",
+    "plies": 120,
+    "moves": 60,
+    "illegal_moves": [],
+    "checks": {
+      "date": true,
+      "white": true,
+      "black": true,
+      "result": true,
+      "plies": true,
+      "eco": true,
+      "opening_moves": true,
+      "legal": true,
+      "result_header_matches_tag": true
+    },
+    "verified": true,
+    "termination": "agreement",
+    "termination_detail": {
+      "mechanism": "agreement",
+      "result": "1/2-1/2",
+      "final_fen": "8/8/b7/2p4p/P6P/2Kp1k2/3B4/8 w - - 11 61",
+      "threefold_on_board": false,
+      "fifty_move_available": false,
+      "stalemate": false,
+      "insufficient_material": false,
+      "checkmate": false,
+      "in_check": false,
+      "halfmove_clock": 11,
+      "checks_only_note": false
+    },
+    "final_material": "White has 1 king, 1 bishop, 2 pawns. Black has 1 king, 1 bishop, 3 pawns.",
+    "opposite_colored_bishops": true,
+    "repetitions": [
+      {
+        "position_key": "8/8/b7/2p4p/P6P/2Kp4/3Bk3/8 b - -",
+        "occurrences": 2,
+        "plies": [
+          115,
+          119
+        ],
+        "moves": [
+          "Bd2",
+          "Bd2"
+        ],
+        "all_visits_were_checks": false,
+        "fen": "8/8/b7/2p4p/P6P/2Kp4/3Bk3/8 b - - 10 60"
+      },
+      {
+        "position_key": "8/8/b7/2p4p/P6P/2Kp1k2/3B4/8 w - -",
+        "occurrences": 2,
+        "plies": [
+          116,
+          120
+        ],
+        "moves": [
+          "Kf3",
+          "Kf3"
+        ],
+        "all_visits_were_checks": false,
+        "fen": "8/8/b7/2p4p/P6P/2Kp1k2/3B4/8 w - - 11 61"
+      }
+    ],
+    "perpetual_check_repetition": false
+  }
+]
